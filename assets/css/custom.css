@@ -1,0 +1,207 @@
+:root {
+  --card-radius: 14px !important;
+  --card-border: rgba(255, 255, 255, 0.35) !important;
+  --card-shadow: 0 10px 26px rgba(15, 23, 42, 0.14) !important;
+  --card-shadow-hover: 0 16px 34px rgba(15, 23, 42, 0.2) !important;
+  --card-overlay: rgba(255, 255, 255, 0.88) !important;
+  --card-overlay-strong: rgba(255, 255, 255, 0.96) !important;
+  --text-strong: #1f2937 !important;
+  --text-soft: #334155 !important;
+  --accent: #ce1b28 !important;
+}
+
+/* Inline SVG icon support used in HTML markup. */
+.icon.svg-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon.svg-icon:before {
+  content: none !important;
+}
+
+.icon.svg-icon svg {
+  width: 1em;
+  height: 1em;
+}
+
+input[type="checkbox"]:checked + label:before,
+input[type="radio"]:checked + label:before {
+  content: "✓";
+  font-family: inherit;
+  font-weight: 600;
+}
+
+#header > nav > a[href="#menu"]:before {
+  content: "☰";
+  font-family: inherit;
+  font-weight: 700;
+}
+
+#menu .close:before {
+  content: "×";
+  font-family: inherit;
+  font-weight: 700;
+}
+
+a.my_link:hover {
+  text-decoration: underline !important;
+  color: #0080a4 !important;
+}
+
+/* Keep icon anchor non-clickable as requested earlier. */
+a.icon.svg-icon {
+  pointer-events: none !important;
+  cursor: default !important;
+}
+
+/* Project card title links */
+h3 a.project-link {
+  color: #a53b43 !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.01em;
+}
+
+h3 a.project-link:hover {
+  color: var(--accent) !important;
+  border-color: var(--accent) !important;
+}
+
+h3 a.project-link:active {
+  color: #b71824 !important;
+  border-color: #b71824 !important;
+}
+
+/* Base card polish */
+.content{
+  border-radius: var(--card-radius) !important;
+  box-shadow: var(--card-shadow) !important;
+  filter: blur(0.1px) contrast(0.8) brightness(1) saturate(1.2);
+}
+
+/* Highlights project links: hover + click feedback. */
+.highlights > section {
+  cursor: pointer;
+}
+
+.highlights .content {
+  max-width: 22rem;
+  margin: 0 auto;
+  padding: 1.9rem !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.highlights .content:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--card-shadow-hover) !important;
+}
+
+.highlights .content:active {
+  transform: translateY(-2px);
+}
+
+.highlights .content p {
+  color: var(--text-soft);
+  font-size: 0.96rem;
+  line-height: 1.7;
+}
+
+.highlights .content h3,
+.highlights .content h3 a {
+  color: var(--text-strong) !important;
+}
+
+.highlights .content .project-link {
+  text-decoration: none;
+  border: 1px solid transparent !important;
+  transition: color 0.18s ease, border-color 0.18s ease;
+}
+
+/* Testimonials readability and spacing */
+.testimonials .content {
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.testimonials .content .credit strong {
+  margin-right: 0.45rem !important;
+}
+
+.testimonials .content blockquote p {
+  color: var(--text-soft);
+}
+
+/* Individual project card backgrounds with stronger contrast overlay */
+.content.rp-calculator {
+  background-image: linear-gradient(var(--card-overlay), rgba(219, 240, 255, 0.88), var(--card-overlay-strong)),
+    url("../../images/rp-calculator-bg.png") !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  box-shadow: 0 0 26px 0 rgba(219, 240, 255, 0.54) !important;
+}
+
+.content.stopwatch-game {
+  background-image: linear-gradient(var(--card-overlay), rgba(219, 219, 255, 0.88), var(--card-overlay-strong)),
+    url("../../images/stopwatch-game-bg.png") !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  box-shadow: 0 0 26px 0 rgba(219, 219, 255, 0.54) !important;
+}
+
+.content.weather-maps-app {
+  background-image: linear-gradient(var(--card-overlay), rgba(255, 234, 219, 0.88), var(--card-overlay-strong)),
+    url("../../images/weather-maps-app-bg.png") !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  box-shadow: 0 0 26px 0 rgba(255, 234, 219, 0.54) !important;
+}
+
+.content.time-dilation {
+  background-image: linear-gradient(var(--card-overlay), rgba(244, 219, 255, 0.88), var(--card-overlay-strong)),
+    url("../../images/time-dilation-bg.png") !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  box-shadow: 0 0 26px 0 rgba(244, 219, 255, 0.54) !important;
+}
+
+.content.star-classification-home {
+  background-image: linear-gradient(var(--card-overlay), rgba(219, 255, 227, 0.88), var(--card-overlay-strong)),
+    url("../../images/star-classification-home-bg.png") !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  box-shadow: 0 0 26px 0 rgba(219, 255, 227, 0.54) !important;
+}
+
+.content.star-classification {
+  background-image: linear-gradient(var(--card-overlay), rgba(255, 254, 219, 0.88), var(--card-overlay-strong)),
+    url("../../images/star-classification-bg.png") !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  box-shadow: 0 0 26px 0 rgba(255, 254, 219, 0.54) !important;
+}
+
+.error-message {
+  color: #ff4d4d; /* Red for errors */
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+  height: 1.2rem; /* Reserve space to prevent layout shift */
+}
+
+/* Mobile tuning */
+@media screen and (max-width: 736px) {
+  .highlights .content {
+    max-width: 100%;
+    padding: 1.5rem !important;
+  }
+
+  .highlights .content p {
+    font-size: 0.96rem;
+    line-height: 1.62;
+  }
+}
